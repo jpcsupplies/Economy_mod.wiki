@@ -99,7 +99,7 @@ The following data structures should cater up to at least Abstract stage 10 of f
 Database: Players
 Purpose: Tracks players bank balance, UID, and when they last were online
 Content:
-UID, Balance, Last seen timestamp
+UID, Balance, "alias", "Last seen timestamp"
 
 Database: Stale
 Purpose: Records players who have not logged in for a while and retains their balance.

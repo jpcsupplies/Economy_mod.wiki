@@ -1,7 +1,7 @@
 
 
 Contents:
-* Overview
+* Project Mission
 * Abstract Outline of Project Stages and Milestones
 * Development Targets (Roadmap)
 * Data Structures and logic considerations

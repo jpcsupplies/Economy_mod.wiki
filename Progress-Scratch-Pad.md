@@ -15,12 +15,11 @@ Achieved\n
 
 
 *        Create a placeholder script that loads off workshop, assign contributors Pending
-*        Configure script to log players into a file with a starting balance-[nothing works so far, its either f'kin not allowed, or doesnt work]
 
 
 Pending
 
-
+*        Configure script to log players into a file with a starting balance-[nothing works so far, its either f'kin not allowed, or doesnt work]
 *        Add a command to permit players to examine their balance\n -[Command added but partially functional]
 *        Configure script to read a config file containing things like starting balance, server bank balance, currency name, server trading company name, delivery method, delivery speed etc - although they will be placeholders at this stage they should read into memory
 

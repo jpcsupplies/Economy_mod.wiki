@@ -3,7 +3,7 @@ Workshop Release page:
 
 Summary:
 This is a plan for a simple steam workshop mod of "Space Engineers" which adds an Economic system to the game.
-Basically it tracks a money balance against all players, and assigns a monetary value to each ore and refined construction material. This value will be customisable via a configuraiton file. Players can then buy or sell these materials, or pay each other.
+Basically it tracks a money balance against all players, and assigns a monetary value to each ore and refined construction material. This value will be customisable via a configuration file. Players can then buy or sell these materials, or pay each other.
 
 
 In short -

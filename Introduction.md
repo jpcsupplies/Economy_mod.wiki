@@ -1,5 +1,3 @@
-Welcome to the Economy_mod wiki!
-
 Workshop Release page: 
 [Space Engineers Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=504209260&devcomment=1&tscn=1440323237)
 

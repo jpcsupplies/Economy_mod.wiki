@@ -11,6 +11,7 @@ In short -
 * It assigns a economic value to each raw material or resource
 * It allows players to calculate approximate value of ores or cargo quantities
 * It allows players to trade these.
+* Balance survives server restarts
 
 
 Contents:

@@ -2,37 +2,39 @@ These are the Abstract Summary stages broken up into smaller easier to digest ta
 
 Testing Phase
 
-1: Create a placeholder script that loads off workshop, assign contributors
-2: Configure script to read a config file containing things like starting balance, server bank balance, currency name, server trading company name, delivery method, delivery speed etc - although they will be placeholders at this stage they should read into memory
-3: Configure script to log players into a file with a starting balance
-4: Add a command to permit players to examine their balance
-5: Add a command for admins to set players balances
-6: Add a command to allow players to transfer their balance to other players
-7: Add a database of all ores and resources (and blocks?) and assign an arbitrary default value for each ore
-8: Add a command to read the price of a particular resource from this data base
-9: Configure script to create a file with the "server pool" balance of each resource type.
-10: Configure some sort of file to record items particular players have for sale, what quantity, and what price - universal auction market?
+1. Create a placeholder script that loads off workshop, assign contributors
+1. Configure script to read a config file containing things like starting balance, server bank balance, currency name, server trading company name, delivery method, delivery speed etc - although they will be placeholders at this stage they should read into memory
+1. Configure script to log players into a file with a starting balance
+1. Add a command to permit players to examine their balance
+1. Add a command for admins to set players balances
+1. Add a command to allow players to transfer their balance to other players
+1. Add a database of all ores and resources (and blocks?) and assign an arbitrary default value for each ore
+1. Add a command to read the price of a particular resource from this data base
+1. Configure script to create a file with the "server pool" balance of each resource type.
+1. Configure some sort of file to record items particular players have for sale, what quantity, and what price - universal auction market?
 
 
 Functionality Phase
-1: Add functionality to read contents of players inventory
-2: Add functionality to allow these items to be added or removed
-3: Add functionality to sell items to "Server pool" or to the "auction list" of items players have for sale. This should remove item from inventory.
-4: Add functionality to buy items from "server pool" or from the "auction list" - purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space
-5: Add functionality to display items for sale in server pool
-6: Add functionality to display all the prices and quantities available of given items for sale by players.
+
+1. Add functionality to read contents of players inventory
+1. Add functionality to allow these items to be added or removed
+1. Add functionality to sell items to "Server pool" or to the "auction list" of items players have for sale. This should remove item from inventory.
+1. Add functionality to buy items from "server pool" or from the "auction list" - purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space
+1. Add functionality to display items for sale in server pool
+1. Add functionality to display all the prices and quantities available of given items for sale by players.
 
 
 Usability Phase
-1: Admin commands to adjust "default price" database
-2: Admin commands to tweak "server pool" bank balance - if the server runs out of money it should not buy more ore until the old ore is sold
-3: Admin commands to tweak quantities in server pool ? 
-4: Admin commands to tweak players sale items ?
-5: some way to spawn ships with ores?
-6: some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live?
-7: realism - can we make the plugin work with the contents of a in-game crate?
-8: Statistics commands?
-9: Savings/loans commands - new players take out loan to build a miner and pay it back etc? can only trade with server until paid off etc etc
+
+1. Admin commands to adjust "default price" database
+1. Admin commands to tweak "server pool" bank balance - if the server runs out of money it should not buy more ore until the old ore is sold
+1. Admin commands to tweak quantities in server pool ? 
+1. Admin commands to tweak players sale items ?
+1. some way to spawn ships with ores?
+1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live?
+1. realism - can we make the plugin work with the contents of a in-game crate?
+1. Statistics commands?
+1. Savings/loans commands - new players take out loan to build a miner and pay it back etc? can only trade with server until paid off etc etc
 
 
 Notes: when selling to "server pool" players are paid immediately but only get the default "value" set in the resource default price database; if selling on auction (call it free market?) players are only paid if the item is purchased.

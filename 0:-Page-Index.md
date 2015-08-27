@@ -1,14 +1,14 @@
 
 
 Contents:
-* Introduction
-* Project Mission
-* Abstract Outline of Project Stages and Milestones
-* Development Targets (Roadmap)
-* Data Structures and logic considerations
-* Pseudo Technical Capability Discussion
-* Key indicator stages
-* General Notes to Self
+1. Introduction
+1. Project Mission
+1. Abstract Outline of Project Stages and Milestones
+1. Development Targets (Roadmap)
+1. Data Structures and logic considerations
+1. Pseudo Technical Capability Discussion
+1. Key indicator stages
+1. General Notes to Self
 
 
 Modding Information

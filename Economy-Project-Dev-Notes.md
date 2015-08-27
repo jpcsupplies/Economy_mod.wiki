@@ -5,26 +5,30 @@ Summary:
 This is a plan for a simple steam workshop mod of "Space Engineers" which adds an Economic system to the game.
 Basically it tracks a money balance against all players, and assigns a monetary value to each ore and refined construction material. This value will be customisable via a configuraiton file. Players can then buy or sell these materials, or pay each other.
 
+
 In short -
 * It tracks a money balance against all players that join the server.
 * It assigns a economic value to each raw material or resource
 * It allows players to calculate approximate value of ores or cargo quantities
 * It allows players to trade these.
 
+
 Contents:
-- Overview
-- Abstract Outline of Project Stages and Milestones
-- Development Targets (Roadmap)
-- Data Structures and logic considerations
-- Pseudo Technical Capability Discussion
-- Key indicator stages
-- General Notes to Self
+* Overview
+* Abstract Outline of Project Stages and Milestones
+* Development Targets (Roadmap)
+* Data Structures and logic considerations
+* Pseudo Technical Capability Discussion
+* Key indicator stages
+* General Notes to Self
+
 
 Modding Information
-- Transcript of Keen Software Modding Tutorial
-- Mod Autopsy list
+* Transcript of Keen Software Modding Tutorial
+* Mod Autopsy list
+
 
 Public User Documentation etc.
-- Public Guide Overview
-- Public guide command list
-- Roleplay Canon and Backstory
+* Public Guide Overview
+* Public guide command list
+* Roleplay Canon and Backstory

@@ -8,7 +8,9 @@ Basically it tracks a money balance against all players, and assigns a monetary 
 
 In short -
 * It tracks a money balance against all players that join the server.
+* Players can pay each other
 * It assigns a economic value to each raw material or resource
 * It allows players to calculate approximate value of ores or cargo quantities
 * It allows players to trade these.
+
 * Balance survives server restarts

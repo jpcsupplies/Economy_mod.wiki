@@ -16,15 +16,16 @@ UID, Balance, alias, Last seen timestamp
 
 Database: Price Table
 Purpose: A generic list of default recommended prices for commodities, and a list human readable descriptions to use instead of less friendly product ID's
+This could be adapted later to record the highest and lowest buy and sell prices set by the player market
 Content:
-Product ID, plain text description, unit price
+Product ID, plain text description, unit buy price, unit sell price,(total qty in market at all prices?)
 
 
 Database: Order Book
 Purpose: Records all items for sale or wanted to buy by players, and the offer price, Optionally refer to the station which is selling the goods at this price (for elite style trading functionality) This could be replaced by simply creating an Order book for each station also.
 Content:
 UID of seller, Product ID, Sell, Quantity, Sell Price, Optional ID of trade station
-UID of buyer, Product ID, Buy, Quantity, Desired Buy Price, Optional ID of trade stationt
+UID of buyer, Product ID, Buy, Quantity, Desired Buy Price, Optional ID of trade station
 Notes: Orderbook could also contain a qty filled/sold field, but shouldn't be needed as the figure drops as each sale is made.
 
 
@@ -48,7 +49,7 @@ Station ID, GPS coords of the connector to dock at
 
 
 Suggested Logic:
-Assets would need to be flagged indestrucable, and converted to stations to prevent them moving. They should also be prevented from being powered up, and possibly remove ownership so that they cannot be exploted by the seller as an indestructable warship. Optionally they could be removed entirely from the map - or moved to a "used car lot" however this may cause issues with space stations which are usually aesthetically reliant on adjacent asteroids (or planets?)
+Assets would need to be flagged indestructible, and converted to stations to prevent them moving. They should also be prevented from being powered up, and possibly remove ownership so that they cannot be exploited by the seller as an indestructible warship. Optionally they could be removed entirely from the map - or moved to a "used car lot" however this may cause issues with space stations which are usually aesthetically reliant on adjacent asteroids (or planets?)
 
 
 Alternate system - ships are moved to a "used car lot" and have a "buy now" button or similar attached to it, (all doors are opened and only gravity is left running? perhaps have a single gravity generator in the used car lot providing gravity and the ships are powered off?) Similarly space stations are NOT moved but still have a buy now button on them. Sellers could opt to have an unlimited range beacon to advertise its location.

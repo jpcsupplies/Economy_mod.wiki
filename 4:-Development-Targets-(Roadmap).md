@@ -2,12 +2,12 @@ These are the Abstract Summary stages broken up into smaller easier to digest ta
 
 Testing Phase
 
-1. Create a placeholder script that loads off workshop, assign contributors
+1. ~~Create a placeholder script that loads off workshop, assign contributors~~
 1. Configure script to read a config file containing things like starting balance, server bank balance, currency name, server trading company name, delivery method, delivery speed etc - although they will be placeholders at this stage they should read into memory
-1. Configure script to log players into a file with a starting balance
-1. Add a command to permit players to examine their balance
-1. Add a command for admins to set players balances
-1. Add a command to allow players to transfer their balance to other players
+1. ~~Configure script to log players into a file with a starting balance~~
+1. ~~Add a command to permit players to examine their balance~~
+1. ~~Add a command for admins to set players balances~~
+1. ~~Add a command to allow players to transfer their balance to other players~~
 1. Add a database of all ores and resources (and blocks?) and assign an arbitrary default value for each ore
 1. Add a command to read the price of a particular resource from this data base
 1. Configure script to create a file with the "server pool" balance of each resource type.

@@ -3,15 +3,15 @@ This guide is to flesh out the specifics of this workshop mod for integrating an
 Below is a rough outline of stages and planned release milestones.
 
 
-**First stage** is to create simply a plugin that records a players name or id, and assigns an arbitrary starting balance. This balance should survive reconnects or server restarts, (or map wipes, or used in other maps?) and can be listed in game by the relevent player, admins should also be able to read other players balances.
+**First stage** ~~is to create simply a plugin that records a players name or id, and assigns an arbitrary starting balance. This balance should survive reconnects or server restarts, (or map wipes, or used in other maps?) and can be listed in game by the relevent player, admins should also be able to read other players balances.~~
 
 
-**Second Stage** is to allow this balance in part or full to be sent or received in game between players. Most likely using chat commands, although it should have some limitations such as antenna range and so forth this might not be in the initial version to begin with.
+**Second Stage** ~~is to allow this balance in part or full to be sent or received in game between players. Most likely using chat commands, although it should have some limitations such as antenna range and so forth this might not be in the initial version to begin with.~~
 
 
-_This point represents the **pre-alpha milestone**_
+~~_This point represents the **pre-alpha milestone**_~~
 
-**Third stage** is to allow staff to alter this balance in game. (This may eventually be expanded into a tiered system for different level staff)
+~~**Third stage** is to allow staff to alter this balance in game. (This may eventually be expanded into a tiered system for different level staff)~~
 
 
 **Fourth stage** is to assign arbitrary prices to resources and materials in a table which can be looked up in game.

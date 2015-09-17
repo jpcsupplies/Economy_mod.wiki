@@ -14,7 +14,7 @@ Below is a rough outline of stages and planned release milestones.
 ~~**Third stage** is to allow staff to alter this balance in game. (This may eventually be expanded into a tiered system for different level staff)~~
 
 
-**Fourth stage** is to assign arbitrary prices to resources and materials in a table which can be looked up in game.
+~~**Fourth stage** is to assign arbitrary prices to resources and materials in a table which can be looked up in game.~~
 
 
 **Fifth stage** is to allow items in the players inventory (or his ship's would be better) to be transferred either to a special block or sold by a chat command, exchanging that item for its calculated value based on the fourth stage price table.

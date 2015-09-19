@@ -8,7 +8,7 @@ Contents:
 1. Development Targets (Roadmap)
 1. Data Structures and logic considerations
 1. Pseudo Technical Capability Discussion
-1. Key indicator stages
+1. Econ Programming Reference
 1. General Notes to Self
 
 

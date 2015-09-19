@@ -39,6 +39,7 @@ Usability Phase
 
 Notes: when selling to "server pool" players are paid immediately but only get the default "value" set in the resource default price database; if selling on auction (call it free market?) players are only paid if the item is purchased.
 
+## Key stages
 
 Stage 0: autopsy of keen/other sample mods using functions useful to this mod, ore spawner, midspace admin, etc work out how they work, and hopefully get ours working
 

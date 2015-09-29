@@ -1,5 +1,10 @@
 The following data structures should cater up to at least Abstract stage 10 of functionality.
+* Database: **Settings**
+* Purpose: Admin customization of economy behaviour 
+* Content:
+* Assorted settings true/false/values etc
 
+XXXXXXXXXXXXXXX
 
 * Database: **Players**
 * Purpose: Tracks players bank balance, nickname, UID, and when they last were online

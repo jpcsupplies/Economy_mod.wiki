@@ -127,26 +127,26 @@ XXXXXXXXXXXXXXXXXXXXXXXXX
 
 * When posting a buy at a price higher than the lowest price it should purchase all orders to the specified qty up to the price chosen. Example:
 * Order book -
-* Ice for sale (RRP: 0):
-* 10 at 0
-* 20 at 0
-* 100 at 0
-* 200 at 00
+* Ice for sale (RRP: 40):
+* 10 at 40
+* 20 at 50
+* 100 at 80
+* 200 at 100
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-* Player requests to buy 150 ice at 00
-* The script deducts 10*40 (-00) and adds 10 ice to his inventory
-* The script deducts 20*50 (-000) and adds 20 ice to his inventory
-* The script deducts 100*80 (-000) and adds 100 ice to his inventory
-* The script deducts 20*100 (-000) and adds 20 ice to his inventory
+* Player requests to buy 150 ice at 100 each
+* The script deducts 10*40 (400) and adds 10 ice to his inventory
+* The script deducts 20*50 (1000) and adds 20 ice to his inventory
+* The script deducts 100*80 (8000) and adds 100 ice to his inventory
+* The script deducts 20*100 (2000) and adds 20 ice to his inventory
 
 XXXXXXXXXXXXXXXXXXX
 
 * After the sale the player has 150 ice, and order book looks like this:
-* Ice for sale (RRP: 0):
-* 0 at 0
-* 180 at 00
+* Ice for sale (RRP: 40):
+* 0 at 40
+* 180 at 100
 
 XXXXXXXXXXXXXXXXXXXX
 

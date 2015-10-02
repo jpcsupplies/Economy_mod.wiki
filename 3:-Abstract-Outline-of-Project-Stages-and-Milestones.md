@@ -17,10 +17,10 @@ Below is a rough outline of stages and planned release milestones.
 ~~**Fourth stage** is to assign arbitrary prices to resources and materials in a table which can be looked up in game.~~
 
 
-**Fifth stage** is to allow items in the players inventory (or his ship's would be better) to be transferred either to a special block or sold by a chat command, exchanging that item for its calculated value based on the fourth stage price table.
+**Fifth stage** is to allow items in the players inventory (or his ship's would be better) to be transferred either to a special block or sold by a chat command, exchanging that item for its calculated value based on the fourth stage price table. (Sell to player or server)
 
 
-**Sixth stage** is to allow the reverse, a player using either a special block or a chat command can then transfer items into his (or his ships) inventory for a requested amount paid out of his balance.
+**Sixth stage** is to allow the reverse, a player using either a special block or a chat command can then transfer items into his (or his ships) inventory for a requested amount paid out of his balance. (Buy back from server)
 
 
 _This point would be a major **Alpha release milestone** as it represents all major functionality_

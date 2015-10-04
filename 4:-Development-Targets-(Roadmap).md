@@ -16,8 +16,8 @@ Testing Phase
 
 Functionality Phase
 
-1. Add functionality to read contents of players inventory
-1. Add functionality to allow these items to be added or removed
+1. ~~Add functionality to read contents of players inventory~~
+1. ~~Add functionality to allow these items to be added or removed~~
 1. Add functionality to sell items to "Server pool" or to the "auction list" of items players have for sale. This should remove item from inventory.
 1. Add functionality to buy items from "server pool" or from the "auction list" - purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space
 1. Add functionality to display items for sale in server pool

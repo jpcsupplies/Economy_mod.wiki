@@ -25,7 +25,7 @@ Below is a rough outline of stages and planned release milestones.
 
 ~~_This point would be a major **Alpha release milestone** as it represents all major functionality_~~
 
-**Seventh stage** would be to integrate this buying/selling system into a "global" or "world" economy market - where items sold into the market by one player can be purchased out again by another. This would limit available purchases to available goods in the market. This would need to be backed up by an NPC bank balance or trader as the player starting balance would not likely be very practical to begin with and some items will not be in demand yet due to lack of player funds.
+**Seventh stage** ~~would be to integrate this buying/selling system into a "global" or "world" economy market - where items sold into the market by one player can be purchased out again by another. This would limit available purchases to available goods in the market. This would need to be backed up by an NPC bank balance or trader as the player starting balance would not likely be very practical to begin with and some items will not be in demand yet due to lack of player funds.~~
 Optionally this "market" could be available to multiple maps (on the same server) to further maximise available resources. So players could join map 2; just to mine and earn money, but then use the money in map 1 to build a base.
 
 

@@ -31,6 +31,7 @@ Usability Phase
 1. ~~Admin commands to tweak quantities in server pool~~ ? 
 1. Admin commands to tweak players sale items ?
 1. some way to spawn ships with ores?
+1. Missions / Contracts / restocking type ability
 1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live?
 1. ~~realism - can we make the plugin work with the contents of a in-game crate?~~
 1. Statistics commands?

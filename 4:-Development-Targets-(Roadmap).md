@@ -39,6 +39,9 @@ Advanced Wish list
 
 1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live?
 1. some way to spawn ships with ores?
+1. Some way for a players bank balance to be available between servers
+1. Some way for a player to travel between "sectors" (ie connect to another server map) and keep their space ship
+
 Notes: when selling to "server pool" players are paid immediately but only get the default "value" set in the resource default price database; if selling on auction (call it free market?) players are only paid if the item is purchased.
 
 ## Key stages

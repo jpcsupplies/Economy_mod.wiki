@@ -37,7 +37,7 @@ Usability Phase
 
 Advanced Wish list
 
-1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live?
+1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live? ie a web front end for commodity trading
 1. some way to spawn ships with ores?
 1. Some way for a players bank balance to be available between servers
 1. Some way for a player to travel between "sectors" (ie connect to another server map) and keep their space ship

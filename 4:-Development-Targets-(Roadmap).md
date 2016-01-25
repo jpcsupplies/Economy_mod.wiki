@@ -41,6 +41,7 @@ Advanced Wish list
 1. some way to spawn ships with ores? ie - to deliver shipments to players who bought them, or to deliver to trade outposts
 1. Some way for a players bank balance to be available between servers
 1. Some way for a player to travel between "sectors" (ie connect to another server map) and keep their space ship
+1. A bounty and/or legal status and/or top gun scoring system.   (kill a pirate/raiding player get paid a bounty, your rating goes up, kill/raid/destroy/steal something your rating goes down.)  
 
 Notes: when selling to "server pool" players are paid immediately but only get the default "value" set in the resource default price database; if selling on auction (call it free market?) players are only paid if the item is purchased.
 

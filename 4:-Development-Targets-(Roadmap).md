@@ -11,7 +11,7 @@ Testing Phase
 1. ~~Add a database of all ores and resources (and blocks?) and assign an arbitrary default value for each ore~~
 1. ~~Add a command to read the price of a particular resource from this data base~~
 1. ~~Configure script to create a file with the "server pool" balance of each resource type.~~
-1. Configure some sort of file to record items particular players have for sale, what quantity, and what price - universal auction market?
+1. ~~Configure some sort of file to record items particular players have for sale, what quantity, and what price etc~~ - universal auction market?
 
 
 Functionality Phase

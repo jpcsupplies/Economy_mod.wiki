@@ -30,14 +30,15 @@ Usability Phase
 1. ~~Admin commands to tweak "server pool" bank balance - if the server runs out of money it should not buy more ore until the old ore is sold~~
 1. ~~Admin commands to tweak quantities in server pool~~ ? 
 1. Admin commands to tweak players sale items ?
-1. some way to spawn ships with ores?
-1. Automatic Missions / Contracts / restocking type ability/incentive/subsidy of some sort?
-1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live?
+1. Restocking: Automatic resupply Missions / Contracts / incentive / subsidy of some sort?
 1. ~~realism - can we make the plugin work with the contents of a in-game crate?~~
 1. Statistics commands?
 1. Savings/loans commands - new players take out loan to build a miner and pay it back etc? can only trade with server until paid off etc etc
 
+Advanced Wish list
 
+1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live?
+1. some way to spawn ships with ores?
 Notes: when selling to "server pool" players are paid immediately but only get the default "value" set in the resource default price database; if selling on auction (call it free market?) players are only paid if the item is purchased.
 
 ## Key stages

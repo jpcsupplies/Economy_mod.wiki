@@ -1,4 +1,6 @@
-Note: All changes are now made on the steam instruction manual below is out of date.
+Note: All changes are now made on the steam instruction manual
+
+The below is out of date.
 
 This workshop idea was inspired by the fictional mining trade company story dreamt up for my Space engineers ships, stations, game servers and so forth.
 

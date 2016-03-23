@@ -43,7 +43,7 @@ Usability Phase (Beta Milestone)
 
 Enhancement Phase (Beta 2)
 
-1. Get things like the load/unload cargo commands working. and linked to mission system
+1. Get player trade things like the load/unload/restrict/max buy/max sell cargo commands etc working.
 1. Visual and sound queues when entering a trade zone
 1. Ambient NPC traders? Used to balance stock on NPC markets. Despawn out of sight.   Effect market supply if captured or destroyed. Can trade with players.
 1. Offers/Auction system: Players can post to buy or sell a qty of an item at a desired price.  This will follow a tiered pricing structure.  ie buy 10 ice,  if 4 ice is offered for sale for 1each, and 6 ice is for sale for 2each, then buying 10 would cost 16. (4x1 [+] 6x2) same process for buy offers.  Selling 10 ice, where a buy offer of 1 is offered on 4, and 6 on 2, the seller of 4 at 1 would earn 4, and the seller of 6 at 2 would earn 12.

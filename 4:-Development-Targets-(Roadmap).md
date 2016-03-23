@@ -29,8 +29,9 @@ Usability Phase (Beta Milestone)
 1. ~~Admin commands to adjust "default price" database~~
 1. ~~Admin commands to tweak "server pool" bank balance - if the server runs out of money it should not buy more ore until the old ore is sold~~
 1. ~~Admin commands to tweak quantities in server pool~~ ? 
-1. Admin commands to tweak players sale items ?
+1. ~~commands to tweak players sale items~~
 1. Restocking: Automatic resupply Missions / Contracts / incentive / subsidy of some sort?
+1. Ambient NPC traders? Used to balance stock on NPC markets. Despawn out of sight.   Effect market supply if captured or destroyed. Can trade with players.
 1. Under/over sell - where markets overlap the lowest priced in-stock item is the sell (to players) price displayed/available in pricing.  Likewise the highest buy (from players) price with available funds will be the price displayed/used when players trade.  
 1. Offers can be posted to buy or sell a qty of an item at a desired price.  This will follow a tiered pricing structure.  ie buy 10 ice,  if 4 ice is offered for sale for 1each, and 6 ice is for sale for 2each, then buying 10 would cost 16. (4x1 [+] 6x2) same process for buy offers.  Selling 10 ice, where a buy offer of 1 is offered on 4, and 6 on 2, the seller of 4 at 1 would earn 4, and the seller of 6 at 2 would earn 12.
 1. realism - can we make the plugin work with the contents of a in-game crate (for market interaction) and/or make it so items can be stolen by attacking a players market (eg grinding/destroying the beacon/crate throws out some (not all) stock)

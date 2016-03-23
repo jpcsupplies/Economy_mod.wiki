@@ -1,4 +1,4 @@
-These are the Abstract Summary stages broken up into smaller easier to digest targets. The order is not as critical.
+These are the Abstract Summary stages broken up into smaller easier to digest targets. The order is not as critical. Nor are all items set in stone.
 
 Testing Phase (Pre-Alpha milestone)
 
@@ -25,6 +25,7 @@ Functionality Phase (Alpha 1 and 2 Milestone)
 1. ~~Statistics commands?~~ Hud tells players available ~~funds~~, ~~faction~~, cargo space, ~~current missions~~, contract count and gps location?
 1. Restocking: Automatic resupply Missions / Contracts / incentive / subsidy of some sort?
 1. some sort of auto price scaling based on scarcity or glut of given items in NPC market
+1. refueling - trade of gas items directly
 
 
 Usability Phase (Beta Milestone)
@@ -37,6 +38,7 @@ Usability Phase (Beta Milestone)
 1. Under/over sell - where markets overlap the lowest priced in-stock item is the sell (to players) price displayed/available in pricing.  Likewise the highest buy (from players) price with available funds will be the price displayed/used when players trade.  
 1. Ability to trade ships/stations automatically
 1. Savings/loans commands - new players take out loan to build a miner and pay it back etc? can only trade with server until paid off etc etc
+1. Gifting system?
 
 
 Enhancement Phase (Beta 2)
@@ -45,7 +47,6 @@ Enhancement Phase (Beta 2)
 1. Offers/Auction system: Players can post to buy or sell a qty of an item at a desired price.  This will follow a tiered pricing structure.  ie buy 10 ice,  if 4 ice is offered for sale for 1each, and 6 ice is for sale for 2each, then buying 10 would cost 16. (4x1 [+] 6x2) same process for buy offers.  Selling 10 ice, where a buy offer of 1 is offered on 4, and 6 on 2, the seller of 4 at 1 would earn 4, and the seller of 6 at 2 would earn 12.
 1. Ability to auto scan GPS navigation data into a trade-able database (eg ore deposits, asteroids, drone/exploration, ships/stations, planets etc) where credit is given to scanner of data.  (asteroid #621 iron/ice/cobalt discovered by fred 1/1) (station #23 1000000 tons discovered by fred 2/1) (pirates spotted by fred 3/1) 
 1. realism - can we make the plugin work with the contents of a in-game crate (for market interaction) and/or make it so items can be stolen by attacking a players market (eg grinding/destroying the beacon/crate throws out some (not all) stock)
-
 
 Advanced Wish list (Gamma/Major release Milestone)
 

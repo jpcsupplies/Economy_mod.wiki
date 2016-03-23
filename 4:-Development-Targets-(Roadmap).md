@@ -36,7 +36,9 @@ Usability Phase (Beta Milestone)
 1. realism - can we make the plugin work with the contents of a in-game crate (for market interaction) and/or make it so items can be stolen by attacking a players market (eg grinding/destroying the beacon/crate throws out some (not all) stock)
 1. ~~Statistics commands?~~ Hud tells players available ~~funds~~, ~~faction~~, cargo space, ~~current missions~~, contract count and gps location?
 1. Savings/loans commands - new players take out loan to build a miner and pay it back etc? can only trade with server until paid off etc etc
-
+1. Appraisal of ships/stations
+1. Ability to trade ships/stations automatically
+1. Ability to auto scan GPS navigation data into a trade-able database (eg ore deposits, asteroids, drone/exploration, ships/stations, planets etc) where credit is given to scanner of data.  (asteroid #621 iron/ice/cobalt discovered by fred 1/1) (station #23 1000000 tons discovered by fred 2/1) (pirates spotted by fred 3/1) 
 
 
 Advanced Wish list (Gamma/Major release Milestone)

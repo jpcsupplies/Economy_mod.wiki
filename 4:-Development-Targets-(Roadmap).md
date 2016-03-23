@@ -14,28 +14,32 @@ Testing Phase
 1. ~~Configure some sort of file to record items particular players have for sale, what quantity, and what price etc~~ - universal auction market?
 
 
-Functionality Phase
+Functionality Phase (Alpha Milestone)
 
 1. ~~Add functionality to read contents of players inventory~~
 1. ~~Add functionality to allow these items to be added or removed~~
 1. ~~Add functionality to sell items to "Server pool"~~ or to the "auction list" of items players have for sale. This should remove item from inventory.
-1. ~~Add functionality to buy items from "server pool"~~ or from the "auction list" - purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space
+1. ~~Add functionality to buy items from "server pool"~~ or from the "auction list" - ~~purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space~~
 1. ~~Add functionality to display items for sale in server pool~~
-1. Add functionality to display all the prices and quantities available of given items for sale by players.
+1. ~~Add functionality to display all the prices and quantities available of given items for sale by players.~~
 
 
-Usability Phase
+Usability Phase (Beta Milestone)
 
 1. ~~Admin commands to adjust "default price" database~~
 1. ~~Admin commands to tweak "server pool" bank balance - if the server runs out of money it should not buy more ore until the old ore is sold~~
 1. ~~Admin commands to tweak quantities in server pool~~ ? 
 1. Admin commands to tweak players sale items ?
 1. Restocking: Automatic resupply Missions / Contracts / incentive / subsidy of some sort?
-1. ~~realism - can we make the plugin work with the contents of a in-game crate?~~
-1. Statistics commands?
+1. Under/over sell - where markets overlap the lowest priced in-stock item is the sell (to players) price displayed/available in pricing.  Likewise the highest buy (from players) price with available funds will be the price displayed/used when players trade.  
+1. Offers can be posted to buy or sell a qty of an item at a desired price.  This will follow a tiered pricing structure.  ie buy 10 ice,  if 4 ice is offered for sale for 1each, and 6 ice is for sale for 2each, then buying 10 would cost 16. (4x1 [+] 6x2) same process for buy offers.  Selling 10 ice, where a buy offer of 1 is offered on 4, and 6 on 2, the seller of 4 at 1 would earn 4, and the seller of 6 at 2 would earn 12.
+1. realism - can we make the plugin work with the contents of a in-game crate (for market interaction) and/or make it so items can be stolen by attacking a players market (eg grinding/destroying the beacon/crate throws out some (not all) stock)
+1. ~~Statistics commands?~~ Hud tells players available ~~funds~~, ~~faction~~, cargo space, ~~current missions~~, contract count and gps location?
 1. Savings/loans commands - new players take out loan to build a miner and pay it back etc? can only trade with server until paid off etc etc
 
-Advanced Wish list
+
+
+Advanced Wish list (Gamma/Major release Milestone)
 
 1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live? ie a web front end for commodity trading
 1. some way to spawn ships with ores? ie - to deliver shipments to players who bought them, or to deliver to trade outposts

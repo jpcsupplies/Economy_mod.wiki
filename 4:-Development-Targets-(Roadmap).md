@@ -11,17 +11,20 @@ Testing Phase (Pre-Alpha milestone)
 1. ~~Add a database of all ores and resources (and blocks?) and assign an arbitrary default value for each ore~~
 1. ~~Add a command to read the price of a particular resource from this data base~~
 1. ~~Configure script to create a file with the "server pool" balance of each resource type.~~
-1. ~~Configure some sort of file to record items particular players have for sale, what quantity, and what price etc~~ - universal auction/offer market?
+1. ~~Configure some sort of file to record items particular players have for sale, what quantity, and what price etc~~
 
 
 Functionality Phase (Alpha 1 and 2 Milestone)
 
 1. ~~Add functionality to read contents of players inventory~~
 1. ~~Add functionality to allow these items to be added or removed~~
-1. ~~Add functionality to sell items to "Server pool"~~ or to the "auction/offer list" of items players have for sale. This should remove item from inventory.
-1. ~~Add functionality to buy items from "server pool"~~ or from the "auction/offer list" - ~~purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space~~
+1. ~~Add functionality to sell items to "Server pool" This should remove item from inventory.~~
+1. ~~Add functionality to buy items from "server pool" purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space~~
 1. ~~Add functionality to display items for sale in server pool~~
 1. ~~Add functionality to display all the prices and quantities available of given items for sale by players.~~
+1. ~~Statistics commands?~~ Hud tells players available ~~funds~~, ~~faction~~, cargo space, ~~current missions~~, contract count and gps location?
+1. Restocking: Automatic resupply Missions / Contracts / incentive / subsidy of some sort?
+1. some sort of auto price scaling based on scarcity or glut of given items in NPC market
 
 
 Usability Phase (Beta Milestone)
@@ -30,16 +33,18 @@ Usability Phase (Beta Milestone)
 1. ~~Admin commands to tweak "server pool" bank balance - if the server runs out of money it should not buy more ore until the old ore is sold~~
 1. ~~Admin commands to tweak quantities in server pool~~ ? 
 1. ~~commands to tweak players sale items~~
-1. Restocking: Automatic resupply Missions / Contracts / incentive / subsidy of some sort?
-1. Ambient NPC traders? Used to balance stock on NPC markets. Despawn out of sight.   Effect market supply if captured or destroyed. Can trade with players.
-1. Under/over sell - where markets overlap the lowest priced in-stock item is the sell (to players) price displayed/available in pricing.  Likewise the highest buy (from players) price with available funds will be the price displayed/used when players trade.  
-1. Offers can be posted to buy or sell a qty of an item at a desired price.  This will follow a tiered pricing structure.  ie buy 10 ice,  if 4 ice is offered for sale for 1each, and 6 ice is for sale for 2each, then buying 10 would cost 16. (4x1 [+] 6x2) same process for buy offers.  Selling 10 ice, where a buy offer of 1 is offered on 4, and 6 on 2, the seller of 4 at 1 would earn 4, and the seller of 6 at 2 would earn 12.
-1. realism - can we make the plugin work with the contents of a in-game crate (for market interaction) and/or make it so items can be stolen by attacking a players market (eg grinding/destroying the beacon/crate throws out some (not all) stock)
-1. ~~Statistics commands?~~ Hud tells players available ~~funds~~, ~~faction~~, cargo space, ~~current missions~~, contract count and gps location?
-1. Savings/loans commands - new players take out loan to build a miner and pay it back etc? can only trade with server until paid off etc etc
 1. ~~Appraisal of ships/stations~~
+1. Under/over sell - where markets overlap the lowest priced in-stock item is the sell (to players) price displayed/available in pricing.  Likewise the highest buy (from players) price with available funds will be the price displayed/used when players trade.  
 1. Ability to trade ships/stations automatically
+1. Savings/loans commands - new players take out loan to build a miner and pay it back etc? can only trade with server until paid off etc etc
+
+
+Enhancement Phase (Beta 2)
+
+1. Ambient NPC traders? Used to balance stock on NPC markets. Despawn out of sight.   Effect market supply if captured or destroyed. Can trade with players.
+1. Offers/Auction system: Players can post to buy or sell a qty of an item at a desired price.  This will follow a tiered pricing structure.  ie buy 10 ice,  if 4 ice is offered for sale for 1each, and 6 ice is for sale for 2each, then buying 10 would cost 16. (4x1 [+] 6x2) same process for buy offers.  Selling 10 ice, where a buy offer of 1 is offered on 4, and 6 on 2, the seller of 4 at 1 would earn 4, and the seller of 6 at 2 would earn 12.
 1. Ability to auto scan GPS navigation data into a trade-able database (eg ore deposits, asteroids, drone/exploration, ships/stations, planets etc) where credit is given to scanner of data.  (asteroid #621 iron/ice/cobalt discovered by fred 1/1) (station #23 1000000 tons discovered by fred 2/1) (pirates spotted by fred 3/1) 
+1. realism - can we make the plugin work with the contents of a in-game crate (for market interaction) and/or make it so items can be stolen by attacking a players market (eg grinding/destroying the beacon/crate throws out some (not all) stock)
 
 
 Advanced Wish list (Gamma/Major release Milestone)
@@ -64,4 +69,4 @@ Notes: when selling to "server pool" players are paid immediately but only get t
 
 ~~Stage 4: implement buy/sell commands to server - Alpha Release milestone~~
 
-Stage 5: Enhance - add in player market and modes and other ideas - Beta Release milestone
+Stage 5: Enhance - add in player market and modes and other ideas - Beta Release milestones

@@ -1,6 +1,6 @@
 These are the Abstract Summary stages broken up into smaller easier to digest targets. The order is not as critical.
 
-Testing Phase
+Testing Phase (Pre-Alpha milestone)
 
 1. ~~Create a placeholder script that loads off workshop, assign contributors~~
 1. ~~Configure script to read a config file containing things like starting balance, server bank balance, currency name, server trading company name, delivery method, delivery speed etc - although they will be placeholders at this stage they should read into memory~~
@@ -14,7 +14,7 @@ Testing Phase
 1. ~~Configure some sort of file to record items particular players have for sale, what quantity, and what price etc~~ - universal auction market?
 
 
-Functionality Phase (Alpha Milestone)
+Functionality Phase (Alpha 1 and 2 Milestone)
 
 1. ~~Add functionality to read contents of players inventory~~
 1. ~~Add functionality to allow these items to be added or removed~~

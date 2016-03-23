@@ -11,15 +11,15 @@ Testing Phase (Pre-Alpha milestone)
 1. ~~Add a database of all ores and resources (and blocks?) and assign an arbitrary default value for each ore~~
 1. ~~Add a command to read the price of a particular resource from this data base~~
 1. ~~Configure script to create a file with the "server pool" balance of each resource type.~~
-1. ~~Configure some sort of file to record items particular players have for sale, what quantity, and what price etc~~ - universal auction market?
+1. ~~Configure some sort of file to record items particular players have for sale, what quantity, and what price etc~~ - universal auction/offer market?
 
 
 Functionality Phase (Alpha 1 and 2 Milestone)
 
 1. ~~Add functionality to read contents of players inventory~~
 1. ~~Add functionality to allow these items to be added or removed~~
-1. ~~Add functionality to sell items to "Server pool"~~ or to the "auction list" of items players have for sale. This should remove item from inventory.
-1. ~~Add functionality to buy items from "server pool"~~ or from the "auction list" - ~~purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space~~
+1. ~~Add functionality to sell items to "Server pool"~~ or to the "auction/offer list" of items players have for sale. This should remove item from inventory.
+1. ~~Add functionality to buy items from "server pool"~~ or from the "auction/offer list" - ~~purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space~~
 1. ~~Add functionality to display items for sale in server pool~~
 1. ~~Add functionality to display all the prices and quantities available of given items for sale by players.~~
 

@@ -26,7 +26,7 @@ Functionality Phase (Alpha 1 and 2 Milestone)
 1. Restocking: Automatic resupply Missions / Contracts / incentive / subsidy of some sort?
 1. some sort of auto price scaling based on scarcity or glut of given items in NPC market
 1. refueling - trade of gas items directly
-
+1. Global messaging + news log system
 
 Usability Phase (Beta Milestone)
 

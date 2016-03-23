@@ -47,9 +47,11 @@ Enhancement Phase (Beta 2)
 1. Offers/Auction system: Players can post to buy or sell a qty of an item at a desired price.  This will follow a tiered pricing structure.  ie buy 10 ice,  if 4 ice is offered for sale for 1each, and 6 ice is for sale for 2each, then buying 10 would cost 16. (4x1 [+] 6x2) same process for buy offers.  Selling 10 ice, where a buy offer of 1 is offered on 4, and 6 on 2, the seller of 4 at 1 would earn 4, and the seller of 6 at 2 would earn 12.
 1. Ability to auto scan GPS navigation data into a trade-able database (eg ore deposits, asteroids, drone/exploration, ships/stations, planets etc) where credit is given to scanner of data.  (asteroid #621 iron/ice/cobalt discovered by fred 1/1) (station #23 1000000 tons discovered by fred 2/1) (pirates spotted by fred 3/1) 
 1. realism - can we make the plugin work with the contents of a in-game crate (for market interaction) and/or make it so items can be stolen by attacking a players market (eg grinding/destroying the beacon/crate throws out some (not all) stock)
+1. tweak fees system. Should we have docking/mooring fees backed up by some sort of crude protection system? Ie a way to require permission to dock, and flag docked ships as not editable until they undock.
 
 Advanced Wish list (Gamma/Major release Milestone)
-
+1. Security system: limiting troll/exploit/abuse - some sort of new player probationary period
+1. Further Automation of NPC pricing.  Base all (initial?) prices on root ore prices, plus markup multiplied by build requirements and altered by available supply.   Ore prices can be effected by supply, which can alter the basic calculation that values all other components.  Component requirements are set by server settings, so this should resolve issues where our pricing is based on a 1:1:1 server and most servers run at least 1:2:2 which makes our prices wrong. backup with a /recalc command to reset the prices based on supply and server settings that effect component costs.
 1. some way to grab out commands from a file written to/from by a php webpage? Or leave databases closed when not using so they can be edited live? ie a web front end for commodity trading
 1. some way to spawn ships with ores? ie - to deliver shipments to players who bought them, or to deliver to trade outposts
 1. Some way for a players bank balance to be available between servers

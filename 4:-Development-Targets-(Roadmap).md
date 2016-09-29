@@ -22,7 +22,7 @@ Functionality Phase (Alpha 1 and 2 Milestone)
 1. ~~Add functionality to buy items from "server pool" purchases from players should pay the correct player, and either place the item in inventory, or throw it at the player from open space~~
 1. ~~Add functionality to display items for sale in server pool~~
 1. ~~Add functionality to display all the prices and quantities available of given items for sale by players.~~
-1. ~~Statistics commands?~~ Hud tells players available ~~funds~~, ~~faction~~, cargo space, ~~current missions~~, contract count and gps location?
+1. ~~Statistics commands?~~ Hud tells players available ~~funds~~, ~~faction~~, cargo space, ~~current missions~~, contract count and ~~gps location~~?
 1. Restocking: Automatic resupply Missions / Contracts / incentive / subsidy of some sort?
 1. some sort of auto price scaling based on scarcity or glut of given items in NPC market
 1. refueling - trade of gas items directly
